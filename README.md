@@ -75,7 +75,3 @@ A stopwatch circuit measures and displays the duration of each match.
 The repository contains the project files and related resources for the digital logic implementation.
 
 *Refer to the repository files for the circuit design and simulation resources.*
-
-## License
-
-No license has been specified yet. Please check the original project ownership and licensing before reusing or distributing the design.
